@@ -1,4 +1,4 @@
-import math
+  import math
 import numpy as np
 import pandas as pd
 import streamlit as st
@@ -1080,12 +1080,13 @@ with tab3:
     )
 
     fig.update_layout(
-        title="Gerçek Veri ve Yapay Kaydırılmış Seri",
+        title=dict(text="Gerçek Veri ve Yapay Kaydırılmış Seri", x=0.02, xanchor="left", y=0.98, yanchor="top", font=dict(size=21, color="#183449")),
         xaxis_title="Gözlem No",
         yaxis_title="Dolum Ağırlığı (mg)"
     )
 
     chart_style(fig, 430)
+    fig.update_layout(legend=dict(orientation="h", yanchor="top", y=-0.18, xanchor="center", x=0.5, font=dict(size=13)), margin=dict(l=18, r=18, t=78, b=92))
 
     st.plotly_chart(
         fig,
@@ -1256,3 +1257,4 @@ st.caption(
     "Shewhart X̄–R • CUSUM • EWMA • "
     "Yapay Kayma • Sinyal Alma Süresi"
 )
+
